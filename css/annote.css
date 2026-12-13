@@ -8,7 +8,7 @@
 @font-face { font-family: "Crimson Text"; src: url("../fonts/CrimsonText-SemiBoldItalic.woff") format("woff"); font-weight: 600; font-style: italic; font-display: swap; }
 
 :root {
-  --papier: #F5F5F2;
+  --papier: #FFFFFF;
   --blanc: #FFFFFF;
   --encre: #000000;
   --gris: #45464A;
