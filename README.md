@@ -5,7 +5,7 @@ Site tiré du rapport de groupe du cours **Éthique & AI** (ECE Paris, Bachelor 
 
 Le rapport est mis en page comme le règlement (UE) 2024/1689 lu et annoté : surligneur sur les phrases clés, notes au stylo en marge, corrections en rouge et en bleu.
 
-**Réalisé par** Thomas Lefebvre, Mohsine Essat, Aymerick Ngampolo, Mory, Stephy, Kemuel.
+**Réalisé par** Thomas Lefebvre, Mohsine Essat, Aymerick Ngampolo, Mory Toure, Steffie Djoko, Kemuel Koki.
 **Encadrant** M. Ridene Taha.
 
 ## Voir le site
