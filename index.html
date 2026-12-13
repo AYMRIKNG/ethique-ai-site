@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comment l’AI Act influe-t-il sur les systèmes de banque et d’assurance ? | Éthique &amp; AI, ECE</title>
+<meta name="description" content="Rapport du cours Éthique &amp; AI (ECE, Bachelor IA, 2026-2027) mis en page comme le règlement lu et annoté : ce que l’AI Act change pour le crédit et l’assurance.">
+<meta name="claude:search" content="Site d’un rapport étudiant (ECE, cours Éthique &amp; AI) sur l’effet de l’AI Act européen sur les banques et les assurances, mis en page comme un texte de loi annoté au surligneur et au stylo : pyramide des risques, classement des usages, six obligations, droit à l’explication, enjeux politiques, calendrier modifié par l’Omnibus numérique.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./css/annote.css">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<div class="intro" id="intro">
+  <div class="intro__plaque" aria-hidden="true">
+    <picture>
+      <source media="(max-aspect-ratio: 9/10)" srcset="./gravures/intro/pesee-portrait-debut.webp">
+      <img class="intro__affiche" src="./gravures/intro/pesee-debut.webp" alt="" fetchpriority="high">
+    </picture>
+    <video class="intro__film" id="intro-film" muted playsinline preload="auto"></video>
+  </div>
+  <img class="intro__positif" src="./gravures/intro/pesee-arrivee.webp" alt="" aria-hidden="true">
+  <div class="intro__fond" aria-hidden="true"></div>
+  <img class="intro__negatif" alt="" aria-hidden="true">
+  <div class="intro__haut">
+    <p class="intro__ref"><span id="intro-ref">Règlement (UE) 2024/1689</span><span class="intro__sous">lu et annoté par six étudiants de l’ECE</span></p>
+    <button class="intro__passer" id="intro-passer" type="button">Passer l’intro</button>
+  </div>
+  <div class="intro__bas" aria-hidden="true">
+    <p class="intro__compte"><span class="intro__art">Art.</span><span class="intro__nombre" id="intro-article">1</span><span class="intro__sur">sur 113</span></p>
+    <p class="intro__legende">Protéger les clients<span class="intro__suite" id="intro-suite"> sans freiner l’innovation.</span></p>
+  </div>
+</div>
+
+<header class="entete">
+  <a class="entete__sigle" href="#couverture" aria-label="Retour au début">É&amp;IA</a>
+  <p class="entete__titre">Règlement (UE) 2024/1689, lu et annoté</p>
+  <nav class="entete__nav" aria-label="Sections">
+    <a href="#pyramide">Le principe</a>
+    <a href="#classer">Classer un usage</a>
+    <a href="#obligations">Obligations</a>
+    <a href="#explication">Explication</a>
+    <a href="#calendrier">Calendrier</a>
+  </nav>
+  <button class="mouvement" id="mouvement" type="button" aria-pressed="true">Animations</button>
+  <div class="entete__fil" aria-hidden="true"><span id="fil"></span></div>
+</header>
+
+<main id="contenu">
+
+<!-- COUVERTURE -->
+<section class="page couverture" id="couverture" aria-labelledby="titre">
+  <aside class="marge">
+    <p class="note stylo" data-note>Notre question,<br>posée au texte lui-même.</p>
+    <svg class="fleche" viewBox="0 0 130 60" aria-hidden="true"><path d="M6 8 C 46 6, 84 18, 118 50"/><path d="M104 50 L119 51 L114 36"/></svg>
+  </aside>
+  <div class="couverture__texte">
+    <p class="surtitre">Ecole Centrale d’Électronique, Bachelor Intelligence Artificielle, cours Éthique &amp; AI, 2026-2027</p>
+    <h1 class="titre" id="titre">Comment l’AI Act influe-t-il sur <mark class="surligne" data-sur>les systèmes de banque et d’assurance</mark>&nbsp;?</h1>
+  </div>
+  <dl class="registre">
+      <div><dt>Réalisé par</dt><dd>Thomas Lefebvre, Mohsine Essat, Aymerick Ngampolo, Mory, Stephy, Kemuel</dd></div>
+      <div><dt>Encadrant</dt><dd>M. Ridene Taha</dd></div>
+    <div><dt>Texte étudié</dt><dd>Règlement (UE) 2024/1689, dit « AI Act »</dd></div>
+  </dl>
+  <figure class="piece couverture__piece" data-piece>
+    <div class="piece__cadre" data-anim="./gravures/anim/balance.mp4"><img src="./gravures/balance-1800.webp" srcset="./gravures/balance-900.webp 900w, ./gravures/balance-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 36vw" width="1800" height="1350" alt="Gravure : une balance porte une boîte noire sur un plateau et une pile de pièces sur l’autre."></div>
+    <figcaption><b>Pièce n° 1.</b> Le modèle et l’argent sur la même balance.</figcaption>
+  </figure>
+  <p class="defiler" aria-hidden="true">Faites défiler pour lire le texte annoté</p>
+</section>
+
+<!-- BANDE -->
+<div class="bande" aria-hidden="true">
+  <div class="bande__ligne"><span>Annexe III, point 5 b)</span><i></i><span>Annexe III, point 5 c)</span><i></i><span>Article 27</span><i></i><span>Article 86</span><i></i><span>Article 99</span><i></i><span>Annexe III, point 5 b)</span><i></i><span>Annexe III, point 5 c)</span><i></i><span>Article 27</span><i></i><span>Article 86</span><i></i><span>Article 99</span><i></i></div>
+</div>
+
+<!-- LE PRINCIPE : PYRAMIDE DES RISQUES -->
+<section class="page pyramide-page" id="pyramide" aria-labelledby="h-pyramide">
+  <div class="pyramide-page__epingle">
+    <aside class="marge">
+      <p class="note"><b>Le principe</b><br>Articles 5, 6, 50 et annexe III</p>
+      <p class="note stylo" data-note>Une même IA peut changer d’étage selon ce qu’elle décide.</p>
+    </aside>
+    <div class="pyramide-page__texte">
+      <h2 class="phrase phrase--moyenne" id="h-pyramide">L’AI Act classe les IA selon le <mark class="surligne" data-sur>risque qu’elles font courir aux personnes</mark>.</h2>
+      <p class="chapo">Plus le risque est grand, plus les obligations sont lourdes. Banques et assurances se retrouvent surtout à l’étage du haut risque.</p>
+    </div>
+    <ol class="pyramide" aria-label="Les quatre niveaux de risque de l’AI Act">
+      <li class="etage etage--1"><div class="etage__bloc"><b>Inacceptable</b><span>Interdit (art. 5)</span></div><p class="etage__ex">Ex. : la notation sociale des personnes.</p></li>
+      <li class="etage etage--2"><div class="etage__bloc"><b>Haut risque</b><span>Annexe III, six obligations</span></div><p class="etage__ex">Ex. : le scoring de crédit, la tarification en assurance vie et santé.</p>
+        <svg class="entoure-etage" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M30 64 C 20 20, 180 6, 300 10 C 384 14, 396 52, 380 84 C 356 116, 160 120, 60 104 C 14 96, 8 62, 40 38"/></svg>
+      </li>
+      <li class="etage etage--3"><div class="etage__bloc"><b>Transparence</b><span>Art. 50</span></div><p class="etage__ex">Ex. : un chatbot client doit dire qu’il est une IA, un contenu généré doit être marqué.</p></li>
+      <li class="etage etage--4"><div class="etage__bloc"><b>Minimal</b><span>Pas d’obligation propre</span></div><p class="etage__ex">Ex. : un outil administratif qui ne décide rien pour une personne.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- I. INTRODUCTION -->
+<section class="page chapitre" id="introduction" data-chapitre="I" aria-labelledby="h-intro">
+  <header class="chapitre__tete">
+    <span class="chapitre__num" aria-hidden="true">I</span>
+    <h2 class="chapitre__titre" id="h-intro">Introduction</h2>
+  </header>
+  <div class="colonnes">
+    <aside class="marge">
+      <p class="note stylo" data-note>Quatre mots reviennent dans tout le rapport.</p>
+    </aside>
+    <div class="texte">
+      <p class="lettrine">L’intelligence artificielle occupe une place de plus en plus importante dans le fonctionnement des entreprises : elle automatise certaines tâches, améliore la prise de décision et optimise les processus internes. Les banques et les assurances sont particulièrement concernées, à travers l’analyse des données clients, la détection des fraudes, l’évaluation des risques ou l’automatisation des services.</p>
+      <p>Mais les décisions prises par des algorithmes ont des conséquences directes sur la vie des gens, quand il s’agit <mark class="surligne" data-sur>d’obtenir un crédit ou de fixer le tarif d’une assurance</mark>.</p>
+    </div>
+  </div>
+  <ol class="considerants">
+    <li><span class="considerants__num">(1)</span><span class="considerants__mot">Discrimination</span><p>Un modèle peut reproduire ou amplifier les biais du passé au moment d’accorder un prêt ou de tarifer un contrat.</p></li>
+    <li><span class="considerants__num">(2)</span><span class="considerants__mot">Transparence</span><p>Un modèle complexe rend la logique d’une décision opaque, pour l’emprunteur comme pour l’assuré.</p></li>
+    <li><span class="considerants__num">(3)</span><span class="considerants__mot">Données</span><p>Données financières, de santé, de comportement : leur exploitation exige confidentialité et gouvernance.</p></li>
+    <li><span class="considerants__num">(4)</span><span class="considerants__mot">Responsabilité</span><p>Quand un système se trompe, l’établissement doit pouvoir en répondre et corriger la décision.</p></li>
+  </ol>
+  <div class="colonnes">
+    <aside class="marge"><p class="note"><b>Règlement (UE) 2024/1689</b><br>adopté en 2024</p></aside>
+    <div class="texte texte--deux">
+      <p>Face à ces préoccupations, l’Union européenne a adopté en 2024 un règlement sur l’intelligence artificielle, l’AI Act. Il encadre le développement et l’utilisation de l’IA tout en favorisant l’innovation et en protégeant les droits fondamentaux. Il repose sur une classification des systèmes selon leur niveau de risque.</p>
+      <p>Les banques et les assurances doivent donc adapter leurs pratiques, leurs systèmes d’information et leur gouvernance, pour trouver <mark class="surligne" data-sur>un équilibre entre performance, compétitivité et protection des consommateurs</mark>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSER UN USAGE -->
+<section class="page classer" id="classer" aria-labelledby="h-classer">
+  <div class="colonnes colonnes--large">
+    <aside class="marge">
+      <p class="note"><b>Annexe III, point 5</b><br>Services privés essentiels</p>
+      <p class="note stylo" id="classer-note" aria-live="polite" data-note>Choisissez un usage : on l’annote dans le texte.</p>
+    </aside>
+    <div>
+      <h2 class="phrase phrase--moyenne" id="h-classer">Quatre usages sur neuf décident de l’accès d’une personne à un crédit ou à une assurance.</h2>
+      <div class="classer__grille">
+        <blockquote class="extrait" id="extrait">
+          <p class="extrait__titre">Ce que dit le texte</p>
+          <p data-ref="5b"><b>5 b)</b> les systèmes destinés à évaluer <span class="extrait__cle">la solvabilité ou le score de crédit</span> des personnes physiques, sauf ceux qui servent à détecter la fraude financière ;</p>
+          <p data-ref="5c"><b>5 c)</b> les systèmes destinés à <span class="extrait__cle">l’évaluation des risques et à la tarification</span> des personnes physiques en assurance vie et santé.</p>
+          <p data-ref="autre" class="extrait__autre">Hors de cette liste, un usage n’est pas automatiquement à haut risque : tout dépend de sa finalité et de son degré d’autonomie dans la décision.</p>
+          <footer>Annexe III, point 5, et considérant 58 (paraphrase)</footer>
+        </blockquote>
+        <div class="usages">
+          <p class="usages__secteur">Assurance</p>
+          <div class="usages__liste" id="usages-assurance"></div>
+          <p class="usages__secteur">Banque</p>
+          <div class="usages__liste" id="usages-banque"></div>
+          <p class="usages__verdict" id="verdict" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- II. ASSURANCES -->
+<section class="page chapitre" id="assurances" data-chapitre="II" aria-labelledby="h-assurances">
+  <header class="chapitre__tete">
+    <span class="chapitre__num" aria-hidden="true">II</span>
+    <h2 class="chapitre__titre" id="h-assurances">L’AI Act dans les assurances</h2>
+  </header>
+  <div class="planche">
+    <figure class="piece" data-piece>
+      <div class="piece__cadre" data-anim="./gravures/anim/parapluie.mp4"><img src="./gravures/parapluie-1800.webp" srcset="./gravures/parapluie-900.webp 900w, ./gravures/parapluie-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 44vw" width="1800" height="1350" loading="lazy" alt="Gravure : un parapluie ouvert sous la pluie."></div>
+      <figcaption><b>Pièce n° 2.</b> L’assurance couvre, l’algorithme décide du prix de la couverture.</figcaption>
+    </figure>
+    <div class="planche__texte">
+      <p class="phrase phrase--moyenne">L’AI Act distingue les usages de l’assurance selon <mark class="surligne" data-sur>leur effet direct sur les assurés</mark>.</p>
+      <div class="deux-listes">
+        <div>
+          <h3 class="petit-titre">Haut risque</h3>
+          <ul class="liste-trait">
+            <li>L’évaluation des risques et la tarification des personnes en assurance vie et santé.</li>
+            <li>Les systèmes qui influencent fortement l’accès d’une personne à certains services d’assurance.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="petit-titre">Pas automatiquement</h3>
+          <ul class="liste-trait liste-trait--bleu">
+            <li>L’automatisation de tâches administratives.</li>
+            <li>L’extraction de documents.</li>
+            <li>Certains outils de détection de fraude.</li>
+          </ul>
+          <p class="note stylo note--dans" data-note>Tout dépend de leur finalité et de leur fonctionnement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="colonnes">
+    <aside class="marge"><p class="note"><b>S’ajoute à</b><br>Solvabilité II et la directive sur la distribution d’assurances (DDA)</p></aside>
+    <div class="registre-enjeux">
+      <h3 class="petit-titre">Ce que cela demande aux compagnies</h3>
+      <dl>
+        <div><dt>Conformité</dt><dd>Recenser les systèmes d’IA utilisés et déterminer leur niveau de risque.</dd></div>
+        <div><dt>Gouvernance des données</dt><dd>Renforcer la qualité, la fiabilité et le suivi des données.</dd></div>
+        <div><dt>Contrôle des modèles</dt><dd>Documenter, tester et surveiller les systèmes d’IA.</dd></div>
+        <div><dt>Responsabilité</dt><dd>Garantir que les décisions assistées par l’IA respectent les droits des assurés.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- LES SIX OBLIGATIONS (défilement horizontal) -->
+<section class="obligations" id="obligations" aria-labelledby="h-obligations">
+  <div class="obligations__tete">
+    <h2 class="phrase phrase--moyenne" id="h-obligations">Dès qu’un usage est à haut risque, <mark class="surligne" data-sur>six obligations s’appliquent</mark>, en banque comme en assurance.</h2>
+    <p class="obligations__aide" aria-hidden="true"><span class="obligations__jauge"><span id="jauge-obligations"></span></span>Faites défiler : les articles passent un à un</p>
+  </div>
+  <div class="obligations__fenetre">
+    <ol class="articles" id="articles">
+      <li class="article"><p class="article__num">Art. 10</p><h3 class="article__titre">Qualité des données</h3><dl><div><dt>Assurance</dt><dd>Garantir des données fiables et représentatives.</dd></div><div><dt>Banque</dt><dd>Entraîner sur des données impartiales, représentatives et sans biais discriminatoires.</dd></div></dl></li>
+      <li class="article"><p class="article__num">Art. 9</p><h3 class="article__titre">Gestion des risques</h3><dl><div><dt>Assurance</dt><dd>Identifier et limiter les risques liés aux algorithmes.</dd></div><div><dt>Banque</dt><dd>Un système continu d’identification et de réduction des risques algorithmiques.</dd></div></dl></li>
+      <li class="article"><p class="article__num">Art. 11 et 13</p><h3 class="article__titre">Transparence</h3><dl><div><dt>Assurance</dt><dd>Documenter le fonctionnement des systèmes.</dd></div><div><dt>Banque</dt><dd>Une documentation claire de la logique d’octroi ou de refus de crédit.</dd></div></dl></li>
+      <li class="article"><p class="article__num">Art. 14</p><h3 class="article__titre">Supervision humaine</h3><dl><div><dt>Assurance</dt><dd>Permettre à un humain de contrôler les résultats.</dd></div><div><dt>Banque</dt><dd>Un analyste ou un conseiller peut réviser ou invalider une décision automatisée.</dd></div></dl></li>
+      <li class="article"><p class="article__num">Art. 12</p><h3 class="article__titre">Traçabilité</h3><dl><div><dt>Assurance</dt><dd>Conserver les journaux d’utilisation et les décisions.</dd></div><div><dt>Banque</dt><dd>Enregistrer automatiquement les événements pour auditer les modèles de scoring.</dd></div></dl></li>
+      <li class="article"><p class="article__num">Art. 15</p><h3 class="article__titre">Précision et cybersécurité</h3><dl><div><dt>Assurance</dt><dd>Garantir la robustesse et la sécurité des systèmes.</dd></div><div><dt>Banque</dt><dd>Résister à l’empoisonnement des données et à la manipulation des modèles.</dd></div></dl></li>
+      <li class="article article--plus"><p class="article__num">Art. 27</p><h3 class="article__titre">Et pour la banque ou l’assureur qui l’utilise</h3><p>Avant la première utilisation d’un système de crédit (5 b) ou d’assurance vie et santé (5 c), une analyse d’impact sur les droits fondamentaux.</p><p class="note stylo" data-note>Un ajout du règlement que le rapport ne détaillait pas.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- III. BANQUES -->
+<section class="page chapitre" id="banques" data-chapitre="III" aria-labelledby="h-banques">
+  <header class="chapitre__tete">
+    <span class="chapitre__num" aria-hidden="true">III</span>
+    <h2 class="chapitre__titre" id="h-banques">L’AI Act dans les banques</h2>
+  </header>
+  <div class="planche planche--inverse">
+    <div class="planche__texte">
+      <p class="phrase phrase--moyenne">Le texte vise d’abord les algorithmes qui <mark class="surligne" data-sur>décident de l’octroi d’un crédit</mark> et de l’accès aux services essentiels.</p>
+      <div class="deux-listes">
+        <div>
+          <h3 class="petit-titre">Explicitement haut risque</h3>
+          <ul class="liste-trait">
+            <li>L’évaluation de la solvabilité et le scoring de crédit pour l’octroi de prêts.</li>
+            <li>Les systèmes qui évaluent le profil de risque des clients et pèsent sur leur accès aux services bancaires essentiels.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="petit-titre">Pas automatiquement</h3>
+          <ul class="liste-trait liste-trait--bleu">
+            <li>L’automatisation des processus administratifs.</li>
+            <li>L’analyse documentaire interne.</li>
+            <li>Certains outils d’assistance client.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <figure class="piece" data-piece>
+      <div class="piece__cadre" data-anim="./gravures/anim/maison.mp4"><img src="./gravures/maison-1800.webp" srcset="./gravures/maison-900.webp 900w, ./gravures/maison-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 44vw" width="1800" height="1350" loading="lazy" alt="Gravure : une maison et, à côté, une pile de pièces."></div>
+      <figcaption><b>Pièce n° 3.</b> Le prêt immobilier, cas d’usage du rapport.</figcaption>
+    </figure>
+  </div>
+  <div class="colonnes">
+    <aside class="marge"><p class="note"><b>Cas d’usage</b><br>Probabilité de défaut d’un emprunteur</p><p class="note stylo" data-note>Quatre conditions, cochées une à une.</p></aside>
+    <div>
+      <p class="phrase phrase--petite">Un modèle entraîné sur des données historiques estime la probabilité de défaut d’un emprunteur. Classé à haut risque, il doit :</p>
+      <ul class="coches">
+        <li><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 11 L9 18 L22 2"/></svg>être testé contre tout biais discriminant, par exemple lié à la localisation du bien ou au profil sociodémographique ;</li>
+        <li><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 11 L9 18 L22 2"/></svg>documenter la gouvernance de ses données d’apprentissage ;</li>
+        <li><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 11 L9 18 L22 2"/></svg>tenir un journal d’audit pour chaque décision d’octroi ou de refus ;</li>
+        <li><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 11 L9 18 L22 2"/></svg>laisser à un conseiller le pouvoir final de valider la recommandation ou d’y surseoir.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="colonnes">
+    <aside class="marge"><p class="note"><b>Une transformation des processus</b></p></aside>
+    <div class="registre-enjeux">
+      <dl>
+        <div><dt>Conformité</dt><dd>Cartographier tous les algorithmes et modèles prédictifs déployés, et évaluer leur criticité.</dd></div>
+        <div><dt>Gouvernance des données</dt><dd>Structurer la collecte et le traitement des données financières et comportementales pour écarter les biais.</dd></div>
+        <div><dt>Contrôle et audit</dt><dd>Auditer régulièrement les modèles et expliquer les décisions aux emprunteurs.</dd></div>
+        <div><dt>Responsabilité</dt><dd>Assumer juridiquement les choix d’octroi, en préservant le recours humain.</dd></div>
+        <div><dt>Autorités</dt><dd>Coordonner l’AI Office européen et les régulateurs du secteur : l’ABE en Europe, l’ACPR en France.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- DROIT À L'EXPLICATION -->
+<section class="page explication" id="explication" aria-labelledby="h-explication">
+  <div class="colonnes colonnes--large">
+    <aside class="marge">
+      <p class="note"><b>Article 86</b><br>Droit à l’explication des décisions individuelles</p>
+      <p class="note stylo" data-note>La banque ne peut plus s’abriter derrière une « boîte noire ».</p>
+    </aside>
+    <div>
+      <h2 class="phrase phrase--moyenne" id="h-explication">Refusé par une IA à haut risque, un client peut obtenir <mark class="surligne" data-sur>des explications claires sur le rôle du système</mark> et sur les principaux éléments de la décision.</h2>
+      <div class="explication__grille">
+        <figure class="piece piece--petite" data-piece>
+          <div class="piece__cadre" data-anim="./gravures/anim/boite.mp4"><img src="./gravures/boite-1800.webp" srcset="./gravures/boite-900.webp 900w, ./gravures/boite-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 30vw" width="1800" height="1350" loading="lazy" alt="Gravure : une boîte noire ouverte d’où sort une feuille écrite."></div>
+          <figcaption><b>Pièce n° 4.</b> La boîte noire, ouverte.</figcaption>
+        </figure>
+        <div class="dossier" id="dossier">
+          <div class="dossier__tete"><p>Avis de décision de crédit <i>(simulation)</i></p><p id="dossier-etape">Étape 1 sur 3</p></div>
+          <ol class="dossier__etapes" aria-hidden="true"><li class="est-faite">Décision</li><li>Explication</li><li>Réexamen</li></ol>
+          <div class="dossier__corps" id="dossier-1">
+            <p>« Votre demande de prêt a été évaluée par un système d’IA classé à haut risque. »</p>
+            <p class="dossier__verdict">Résultat : <span class="rature-fixe">refus</span></p>
+            <ul class="caviardage" aria-label="Motifs masqués">
+              <li><span class="caviardage__texte">Ratio d’endettement</span><span class="caviardage__barre"></span></li>
+              <li><span class="caviardage__texte">Historique de paiement</span><span class="caviardage__barre"></span></li>
+              <li><span class="caviardage__texte">Niveau de fonds propres</span><span class="caviardage__barre"></span></li>
+            </ul>
+            <button class="bouton" id="bouton-expliquer" type="button">Demander l’explication</button>
+          </div>
+          <div class="dossier__corps" id="dossier-2" hidden>
+            <p>La banque explicite les variables qui ont pesé dans le refus :</p>
+            <ul class="variables">
+              <li><mark class="surligne">Ratio d’endettement</mark></li>
+              <li><mark class="surligne">Historique de paiement</mark></li>
+              <li><mark class="surligne">Niveau de fonds propres</mark></li>
+            </ul>
+            <p class="note stylo note--dans">Le rapport ne donne pas de valeurs chiffrées : nous n’en inventons pas.</p>
+            <button class="bouton" id="bouton-contester" type="button">Contester et demander un réexamen humain</button>
+          </div>
+          <div class="dossier__corps" id="dossier-3" hidden>
+            <p>Un analyste ou un conseiller réexamine le dossier. Il peut <b>réviser ou invalider</b> la décision automatisée.</p>
+            <div class="signature">
+              <svg viewBox="0 0 320 90" aria-hidden="true"><path d="M8 60 C 30 20, 46 18, 44 52 C 42 78, 62 40, 80 34 C 96 30, 86 66, 104 58 C 122 50, 128 24, 146 30 C 160 36, 150 64, 170 56 C 196 46, 214 26, 236 40 C 250 50, 262 54, 300 30"/><path d="M40 76 C 120 70, 220 72, 300 66"/></svg>
+              <p class="note stylo">Réexaminé par un humain</p>
+            </div>
+            <button class="bouton bouton--clair" id="bouton-recommencer" type="button">Recommencer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IV. ENJEUX POLITIQUES -->
+<section class="page chapitre" id="politique" data-chapitre="IV" aria-labelledby="h-politique">
+  <header class="chapitre__tete">
+    <span class="chapitre__num" aria-hidden="true">IV</span>
+    <h2 class="chapitre__titre" id="h-politique">Les enjeux politiques de l’AI Act</h2>
+  </header>
+  <div class="colonnes">
+    <aside class="marge"><p class="note stylo" data-note>Un texte technique, mais d’abord un compromis.</p></aside>
+    <p class="phrase phrase--moyenne">L’AI Act traduit des <mark class="surligne" data-sur>choix politiques entre des objectifs qui s’opposent</mark>. Cinq enjeux ressortent pour les banques et les assurances.</p>
+  </div>
+  <div class="amendements">
+    <div class="amendements__onglets" id="onglets" role="tablist" aria-label="Les cinq enjeux">
+      <button role="tab" id="onglet-1" aria-controls="enjeu-1" aria-selected="true" type="button"><span>1</span>Protéger sans freiner l’innovation</button>
+      <button role="tab" id="onglet-2" aria-controls="enjeu-2" aria-selected="false" tabindex="-1" type="button"><span>2</span>Concurrence internationale</button>
+      <button role="tab" id="onglet-3" aria-controls="enjeu-3" aria-selected="false" tabindex="-1" type="button"><span>3</span>Qui contrôle, et comment ?</button>
+      <button role="tab" id="onglet-4" aria-controls="enjeu-4" aria-selected="false" tabindex="-1" type="button"><span>4</span>Le poids des intérêts</button>
+      <button role="tab" id="onglet-5" aria-controls="enjeu-5" aria-selected="false" tabindex="-1" type="button"><span>5</span>IA générative et dépendance</button>
+    </div>
+    <div class="amendements__panneaux">
+      <article class="enjeu" id="enjeu-1" role="tabpanel" aria-labelledby="onglet-1">
+        <h3>Protéger les clients sans freiner l’innovation</h3>
+        <p>Le scoring de crédit et l’évaluation des risques en assurance vie et santé sont à haut risque : l’Union veut protéger les clients contre des décisions biaisées ou opaques, tout en laissant les établissements innover.</p>
+        <p>La tension se voit dans l’Omnibus numérique : faute de normes techniques prêtes, les obligations de ces systèmes sont reportées du <del class="rature">2 août 2026</del> <ins class="ajout">2 décembre 2027</ins>.</p>
+        <div class="pour-contre"><p><b>Pour les banques et les assureurs</b>Du temps pour se mettre en conformité.</p><p><b>Pour les critiques</b>Des clients plus longtemps exposés à des décisions mal encadrées.</p></div>
+      </article>
+      <article class="enjeu" id="enjeu-2" role="tabpanel" aria-labelledby="onglet-2" hidden>
+        <h3>Concurrence internationale et groupes présents à l’étranger</h3>
+        <p>L’Europe choisit un cadre contraignant. Les États-Unis vont vers l’allègement (décret du 11 décembre 2025 visant les lois des États) et le Japon a adopté une loi-cadre sans sanctions.</p>
+        <p>La Californie applique depuis janvier 2026 des règles sur les décisions automatisées qui touchent aux finances des consommateurs, quand l’État fédéral cherche à contester ce type de lois. Pour un groupe présent sur plusieurs marchés, cette incertitude juridique a un coût réel.</p>
+      </article>
+      <article class="enjeu" id="enjeu-3" role="tabpanel" aria-labelledby="onglet-3" hidden>
+        <h3>Qui contrôle, et avec quelle cohérence ?</h3>
+        <div class="controle">
+          <div class="controle__schema" aria-hidden="true">
+            <svg viewBox="0 0 520 300"><path class="lien" d="M260 64 L120 160"/><path class="lien" d="M260 64 L400 160"/><path class="lien lien--pointille" d="M120 196 L120 250"/><path class="lien lien--pointille" d="M400 196 L400 250"/></svg>
+            <span class="noeud noeud--haut">AI Office européen</span>
+            <span class="noeud noeud--g">27 autorités nationales</span>
+            <span class="noeud noeud--d">Superviseur financier national</span>
+            <span class="noeud noeud--bas-g">Entreprises en général</span>
+            <span class="noeud noeud--bas-d">Banques et assureurs (art. 74, § 6)</span>
+          </div>
+          <div>
+            <p>L’application est partagée entre l’AI Office et les autorités des 27 États membres, avec un risque d’application inégale. Pour les institutions financières, c’est l’autorité qui les supervise déjà qui surveille aussi leurs IA.</p>
+            <p>La BCE rappelle qu’elle n’a pas de mandat de surveillance du marché au titre de l’AI Act et demande une coordination claire pour éviter une double déclaration. L’ABE juge que l’AI Act complète le droit bancaire, sans allègement pour la supervision humaine, la gouvernance des données ou la cybersécurité.</p>
+          </div>
+        </div>
+        <div class="sanctions">
+          <p><span class="compteur" data-valeur="35">35</span> M€ <span class="ou">ou</span> <span class="compteur" data-valeur="7">7</span> % <small>du chiffre d’affaires mondial, pour une pratique interdite (art. 99, § 3)</small></p>
+          <p><span class="compteur" data-valeur="15">15</span> M€ <span class="ou">ou</span> <span class="compteur" data-valeur="3">3</span> % <small>pour les autres obligations, dont celles du haut risque (art. 99, § 4)</small></p>
+        </div>
+      </article>
+      <article class="enjeu" id="enjeu-4" role="tabpanel" aria-labelledby="onglet-4" hidden>
+        <h3>Le poids des intérêts en présence</h3>
+        <p>Le texte est un compromis. Les fédérations bancaires, comme le comité allemand GBIC, ont demandé de la visibilité sur le calendrier. Les lobbies technologiques, comme la CCIA, ont salué le report tout en réclamant davantage. Les associations de consommateurs craignent un recul des garanties, notamment sur l’accès au crédit.</p>
+      </article>
+      <article class="enjeu" id="enjeu-5" role="tabpanel" aria-labelledby="onglet-5" hidden>
+        <h3>IA générative, dépendance et propriété intellectuelle</h3>
+        <p>Chatbots clients, rédaction de documents : l’IA générative est souvent fournie par des acteurs tiers. L’AI Act impose le marquage des contenus synthétiques (au plus tard le 2 décembre 2026 pour les systèmes déjà sur le marché) et renforce l’information due par le fournisseur d’un modèle à qui construit un système à haut risque dessus.</p>
+        <p>L’enjeu : partager les responsabilités entre créateurs de modèles, établissements financiers et titulaires de droits.</p>
+      </article>
+    </div>
+    <figure class="piece piece--petite amendements__piece" data-piece>
+      <div class="piece__cadre" data-anim="./gravures/anim/loupe.mp4"><img src="./gravures/loupe-1800.webp" srcset="./gravures/loupe-900.webp 900w, ./gravures/loupe-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 26vw" width="1800" height="1350" loading="lazy" alt="Gravure : une loupe posée sur des feuilles écrites."></div>
+      <figcaption><b>Pièce n° 5.</b> Contrôler, mais qui ?</figcaption>
+    </figure>
+  </div>
+  <p class="resume"><b>En résumé,</b> l’AI Act est un compromis entre protection des clients, compétitivité et souveraineté. Pour les banques et les assurances, son impact réel dépendra du calendrier de 2027 et de la coordination entre autorités.</p>
+</section>
+
+<!-- CALENDRIER (défilement horizontal) -->
+<section class="calendrier" id="calendrier" aria-labelledby="h-calendrier">
+  <div class="calendrier__tete">
+    <h2 class="phrase phrase--moyenne" id="h-calendrier">Les règles ont changé <mark class="surligne" data-sur>avant même d’être appliquées</mark>.</h2>
+    <p class="calendrier__auj" id="aujourdhui"></p>
+  </div>
+  <div class="calendrier__fenetre">
+    <ol class="dates" id="dates">
+      <li class="date" data-iso="2024-08-01"><p class="date__jour">1<sup>er</sup> août 2024</p><p>Entrée en vigueur de l’AI Act.</p></li>
+      <li class="date" data-iso="2025-02-02"><p class="date__jour">2 février 2025</p><p>Interdictions et obligation de culture de l’IA.</p></li>
+      <li class="date" data-iso="2025-08-02"><p class="date__jour">2 août 2025</p><p>Modèles d’IA à usage général, gouvernance et sanctions.</p></li>
+      <li class="date" data-iso="2025-12-11"><p class="date__jour">11 décembre 2025</p><p>Décret américain visant les lois des États sur l’IA.</p></li>
+      <li class="date" data-iso="2026-01-01"><p class="date__jour">Janvier 2026</p><p>Californie : règles sur les décisions automatisées.</p></li>
+      <li class="date" data-iso="2026-07-27"><p class="date__jour">27 juillet 2026</p><p>Omnibus numérique, règlement (UE) 2026/1744, en vigueur.</p></li>
+      <li class="date date--raturee" data-iso="2026-08-02"><p class="date__jour"><del class="rature">2 août 2026</del></p><p>Échéance prévue pour le haut risque, <del class="rature">annulée six jours avant</del>. Les règles de transparence (art. 50) s’appliquent bien.</p></li>
+      <li class="date" data-iso="2026-12-02"><p class="date__jour">2 décembre 2026</p><p>Marquage des contenus générés par les systèmes déjà sur le marché.</p></li>
+      <li class="date date--ajout" data-iso="2027-12-02"><p class="date__jour"><ins class="ajout">2 décembre 2027</ins></p><p>Obligations des IA à haut risque de l’annexe III : crédit, assurance vie et santé.</p></li>
+      <li class="date" data-iso="2028-08-02"><p class="date__jour">2 août 2028</p><p>Haut risque pour l’IA intégrée aux produits réglementés (annexe I).</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- V. CONCLUSION -->
+<section class="page chapitre" id="conclusion" data-chapitre="V" aria-labelledby="h-conclusion">
+  <header class="chapitre__tete">
+    <span class="chapitre__num" aria-hidden="true">V</span>
+    <h2 class="chapitre__titre" id="h-conclusion">Conclusion</h2>
+  </header>
+  <p class="verdict-final" id="verdict-final">L’AI Act doit se lire comme <del class="rature">un texte figé</del> <ins class="ajout">une première version</ins>.</p>
+  <div class="colonnes">
+    <aside class="marge"><p class="note stylo" data-note>À notre avis.</p></aside>
+    <div class="texte texte--deux">
+      <p>C’est une vraie avancée : la première loi au monde qui essaie d’encadrer l’IA dans son ensemble. Mais le texte est encore tout récent, comme l’IA elle-même, et il a déjà changé avant d’être appliqué.</p>
+      <p>Il arrive aussi <mark class="surligne" data-sur>par-dessus des lois qui existaient déjà</mark>. Elles se recoupent, et il n’est pas toujours simple de savoir laquelle s’applique. Beaucoup de zones floues devront être précisées avec le temps.</p>
+      <p>Le vrai souci, c’est que l’IA avance plus vite que la loi. Pour les banques et les assurances, il ne suffit pas de se mettre en règle une fois pour toutes : il faudra suivre le texte de près et être prêt à s’adapter.</p>
+    </div>
+  </div>
+  <div class="empilement">
+    <figure class="piece" data-piece>
+      <div class="piece__cadre" data-anim="./gravures/anim/pile.mp4"><img src="./gravures/pile-1800.webp" srcset="./gravures/pile-900.webp 900w, ./gravures/pile-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 40vw" width="1800" height="1350" loading="lazy" alt="Gravure : une pile de livres et de cahiers, un stylo posé sur le dessus."></div>
+      <figcaption><b>Pièce n° 6.</b> Les textes s’empilent, le stylo reste à portée.</figcaption>
+    </figure>
+    <ol class="couches" aria-label="Textes qui s’appliquent déjà, du plus récent au plus ancien">
+      <li class="couche couche--ia"><b>AI Act</b><span>2024, modifié en 2026 : l’IA selon son risque</span></li>
+      <li class="couche"><b>RGPD</b><span>Les données des clients</span></li>
+      <li class="couche"><b>DORA</b><span>La résilience opérationnelle numérique</span></li>
+      <li class="couche"><b>Règles de l’ACPR</b><span>Le contrôle du secteur en France</span></li>
+      <li class="couche"><b>Solvabilité II et DDA</b><span>L’assurance</span></li>
+      <li class="couche"><b>Directives prudentielles</b><span>Les risques bancaires</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- VI. OUVERTURE ET SOURCES -->
+<section class="page chapitre fin" id="ouverture" data-chapitre="VI" aria-labelledby="h-ouverture">
+  <header class="chapitre__tete">
+    <span class="chapitre__num" aria-hidden="true">VI</span>
+    <h2 class="chapitre__titre" id="h-ouverture">Ouverture</h2>
+  </header>
+  <div class="colonnes">
+    <aside class="marge">
+      <p class="note"><b>Et après&nbsp;?</b><br>Les perspectives de l’IA dans les services financiers</p>
+      <p class="note stylo" data-note>Le crédit et l’assurance ne sont qu’un début.</p>
+    </aside>
+    <div>
+      <p class="phrase phrase--moyenne">Au-delà du crédit et de l’assurance, l’IA gagne <mark class="surligne" data-sur>tout le secteur financier</mark> et y pose ses propres questions.</p>
+      <div class="trois trois--ouverture">
+        <div><h3 class="petit-titre">Trading algorithmique et à haute fréquence</h3><p>L’IA soulève des questions de stabilité des marchés et de prévention des krachs éclairs.</p></div>
+        <div><h3 class="petit-titre">FinTech et services de paiement</h3><p>Ils s’appuient massivement sur l’apprentissage automatique pour détecter la fraude en temps réel et authentifier les transactions.</p></div>
+        <div><h3 class="petit-titre">Gestion d’actifs</h3><p>Les robo-advisors et les modèles d’allocation automatisée doivent intégrer explicabilité et transparence pour protéger les investisseurs.</p></div>
+      </div>
+      <p class="ouverture__fin">Dans chacun de ces domaines se reposeront les questions de ce rapport : qui décide, qui explique, et qui répond quand l’algorithme se trompe.</p>
+      <div class="sources">
+        <h3 class="petit-titre">Sources</h3>
+        <p><b>Texte.</b> Règlement (UE) 2024/1689 (AI Act) : articles 5, 9 à 15, 27, 50, 74, 86, 99 et 113, annexe III, considérants 58 et 96. Règlement (UE) 2026/1744 (Omnibus numérique).</p>
+        <p><b>Rapport.</b> Legal 500, Orrick, NatLawReview, Cooley (Omnibus) ; Commission européenne et Orrick (gouvernance et sanctions) ; avis de la BCE, JO C/2026/2285 ; réponse du GBIC à l’Omnibus ; Euronews (CCIA) ; Maison-Blanche et NPR (décret américain) ; Future of Privacy Forum (Japon) ; CPPA (Californie) ; ABE.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <p class="pied__signature">Éthique &amp; AI</p>
+  <dl>
+    <div><dt>Auteurs</dt><dd>Thomas Lefebvre, Mohsine Essat, Aymerick Ngampolo, Mory, Stephy, Kemuel</dd></div>
+    <div><dt>Encadrement</dt><dd>M. Ridene Taha, Ecole Centrale d’Électronique</dd></div>
+    <div><dt>Cursus</dt><dd>Bachelor Intelligence Artificielle, 2026-2027, version 0.1</dd></div>
+  </dl>
+  <a class="pied__haut" href="#couverture">Revenir au début</a>
+</footer>
+
+<script src="./js/vendor/gsap.min.js"></script>
+<script src="./js/vendor/ScrollTrigger.min.js"></script>
+<script src="./js/vendor/SplitText.min.js"></script>
+<script src="./js/vendor/DrawSVGPlugin.min.js"></script>
+<script src="./js/vendor/ScrambleTextPlugin.min.js"></script>
+<script src="./js/vendor/lenis.min.js"></script>
+<script src="./js/annote.js"></script>
+</body>
+</html>
